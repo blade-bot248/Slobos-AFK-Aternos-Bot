@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "UnstablePvPFight.aternos.me",
-    "port": 30292,
+    "ip": "blade248.aternos.me",
+    "port": 55985,
     "version": "",
     "try-creative": false
   },
